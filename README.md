@@ -14,7 +14,7 @@
 
 ## Владельцам серверов: плагин
 
-**[Скачать плагин 0.20.4](https://github.com/MrFoors/MF-Kitchen-Pack/raw/main/plugin/MF-Kitchen-0.20.4.jar)** и положить в `plugins/`.
+**[Скачать плагин 0.21.0](https://github.com/MrFoors/MF-Kitchen-Pack/raw/main/plugin/MF-Kitchen-0.21.0.jar)** и положить в `plugins/`.
 
 Paper или Purpur 26.1.2, Java 25. Плагин в разработке.
 
