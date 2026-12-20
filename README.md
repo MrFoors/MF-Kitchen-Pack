@@ -14,9 +14,11 @@
 
 ## Владельцам серверов: плагин
 
-**[Скачать плагин 0.4.0](https://github.com/MrFoors/MF-Kitchen-Pack/raw/main/plugin/MF-Kitchen-0.4.0.jar)** и положить в `plugins/`.
+**[Скачать плагин 0.5.0](https://github.com/MrFoors/MF-Kitchen-Pack/raw/main/plugin/MF-Kitchen-0.5.0.jar)** и положить в `plugins/`.
 
 Paper или Purpur 26.1.2, Java 25. Плагин в разработке.
+
+Если стоит Nexo, Oraxen или ItemsAdder, ресурспак сам добавится в их общий, отдельно ставить его не нужно. Для ItemsAdder после установки выполни `/iazip`.
 
 ![Помол муки в ступке](images/mortar_fill.png)
 ![Острый люля-кебаб](images/spicy_lula_kebab_preview.png)
