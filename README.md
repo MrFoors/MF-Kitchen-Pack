@@ -4,7 +4,7 @@
 
 ## Игрокам: ресурспак
 
-**[Скачать ресурспак](https://raw.githubusercontent.com/MrFoors/MF-Kitchen-Pack/main/resourcepack/MF-Kitchen-pack-42.zip)**
+**[Скачать ресурспак](https://raw.githubusercontent.com/MrFoors/MF-Kitchen-Pack/main/resourcepack/MF-Kitchen-pack-44.zip)**
 
 1. В игре открой **Настройки → Наборы ресурсов → Открыть папку**.
 2. Перенеси туда скачанный файл, распаковывать не нужно. Старую версию удали.
