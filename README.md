@@ -4,7 +4,7 @@
 
 ## Игрокам: ресурспак
 
-**[Скачать ресурспак](https://raw.githubusercontent.com/MrFoors/MF-Kitchen-Pack/main/resourcepack/MF-Kitchen-pack-54.zip)**
+**[Скачать ресурспак](https://raw.githubusercontent.com/MrFoors/MF-Kitchen-Pack/main/resourcepack/MF-Kitchen-pack-55.zip)**
 
 1. В игре открой **Настройки → Наборы ресурсов → Открыть папку**.
 2. Перенеси туда скачанный файл, распаковывать не нужно. Старую версию удали.
@@ -14,7 +14,7 @@
 
 ## Владельцам серверов: плагин
 
-**[Скачать плагин 0.33.0](https://github.com/MrFoors/MF-Kitchen-Pack/raw/main/plugin/MF-Kitchen-0.33.0.jar)** и положить в `plugins/`.
+**[Скачать плагин 0.34.0](https://github.com/MrFoors/MF-Kitchen-Pack/raw/main/plugin/MF-Kitchen-0.34.0.jar)** и положить в `plugins/`.
 
 Paper или Purpur 26.1.2, Java 25. Плагин в разработке.
 
